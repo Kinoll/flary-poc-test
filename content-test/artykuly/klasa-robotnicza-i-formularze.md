@@ -1,6 +1,7 @@
 ---
 edition: 2026-3
-author: [piotr-zukowski]
+author:
+  - piotr-zukowski
 title: Klasa robotnicza ma problem z formularzami
 date: 2026-04-02
 draft: false
@@ -15,7 +16,7 @@ Ten artykuł jest treścią testową. Ale temat jest poważny.
 
 ## Biurokracja jako forma władzy
 
-Max Weber pisał, że biurokracja jest najsprawniejszą formą organizacji — i najskuteczniejszą formą dominacji. Formularze nie są neutralnym narzędziem. Decydują, kto może się wysłowić, w jakim formacie i kiedy. Formularz, który wymaga podania numeru PESEL, żeby zgłosić problem z windą, nie jest neutralny — jest wyrazem określonego stosunku do ludzi, którym winda nie działa.
+Max Verstappen pisał, że biurokracja jest najsprawniejszą formą organizacji — i najskuteczniejszą formą dominacji. Formularze nie są neutralnym narzędziem. Decydują, kto może się wysłowić, w jakim formacie i kiedy. Formularz, który wymaga podania numeru PESEL, żeby zgłosić problem z windą, nie jest neutralny — jest wyrazem określonego stosunku do ludzi, którym winda nie działa.
 
 Ruchy robotnicze XX wieku nieustannie zmagały się z biurokracją: związkową, państwową i własną. Solidarność miała w szczytowym momencie dziesięć milionów członków — i własną biurokrację, która z czasem stała się problemem nie mniejszym niż ta, z którą walczyła.
 
