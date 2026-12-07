@@ -1,10 +1,2 @@
-public/
-resources/
-.hugo_build.lock
-.DS_Store
-*~
-*.swp
-*.orig
-node_modules/
-backstop_data/
 tmp/
+__pycache__/
