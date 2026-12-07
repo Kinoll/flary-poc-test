@@ -1,8 +1,7 @@
 ---
 edition: 2026-3
-author:
-  - rosa-luksemburg
-title: Żądania z dołu, źródła z góry
+author: [rosa-luksemburg]
+title: "Żądania z dołu, źródła z góry"
 date: 2026-12-02T10:00:00
 draft: false
 tags:
@@ -29,15 +28,15 @@ sources:
     year: "2019"
     title: The Age of Surveillance Capitalism
     publisher: PublicAffairs
-  - pages: 1243–1248
-    author: Hardin, G.
-    journal: Science
-    title: The Tragedy of the Commons
-    issue: "3859"
-    volume: "162"
+  - key: hardin
     type: article
+    author: Hardin, G.
     year: "1968"
-    key: hardin
+    title: The Tragedy of the Commons
+    journal: Science
+    volume: "162"
+    issue: "3859"
+    pages: 1243–1248
   - key: stallman
     type: web
     author: Stallman, R.
@@ -45,7 +44,6 @@ sources:
     title: The GNU Manifesto
     site: GNU Project
     url: https://www.gnu.org/gnu/manifesto.html
-uwaga_redakcji: Ale jaja.
 ---
 
 *Nota redakcji: to tekst testowy. Sprawdza bibliografię, indeksy górne i dolne oraz polskie znaki w tytule. Róża Luksemburg nie pisała o chmurze obliczeniowej, ale przy odrobinie wyobraźni można uznać, że pisała o niczym innym.*
