@@ -1,6 +1,6 @@
-ref: preview/ramka
-source-sha: 2437ae2bd1cc0389a65360663387cb6aabe30646
-content-test: 56401a83eb8370991a818d46e092260dd517e253
+ref: preview/blad
+source-sha: 36bec2021d8fdc2ce87991c6d7ed602b47999bf5
+content-test: d361230fd909188584985457cbc90c95218587cb
 assets-test: d69a1f3b497b1f43dc95086ebb57ac35a1951fa0
-sandbox-content-test: 56401a83eb8370991a818d46e092260dd517e253
+sandbox-content-test: d361230fd909188584985457cbc90c95218587cb
 sandbox-assets-test: d69a1f3b497b1f43dc95086ebb57ac35a1951fa0
