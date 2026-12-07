@@ -145,6 +145,13 @@ Each needs Dominik's OK.
 12. Optional: **the push race** (a CMS publish between the seed job's
     checkout and push): "retrying once on a fresh state", then success.
 
+A source branch without `.github/actions/site-build` (from before the
+shared action) stops at the step "The source has the shared build action"
+with one error, `No shared build action: <ref>@<sha12> has no
+.github/actions/site-build - rebase the branch on master of
+Kinoll/flary-poc-prod`; to check on GitHub with `source-ref` naming such a
+branch (the published site stays).
+
 ## Step 2 for Dominik: a CMS draft across a refresh
 
 CMS: https://kinoll.github.io/flary-poc-test/admin/. A refresh that moves
