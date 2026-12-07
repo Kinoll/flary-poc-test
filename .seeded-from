@@ -1,5 +1,5 @@
-ref: cms/posts/proba-podgladu-wydania
-source-sha: 1a2bbc25305c42c0842b5e7e3de77e69d5489ccb
+ref: master
+source-sha: a7b6504b6bb886bf38adec4bc319645b8557c4b8
 content-test: d361230fd909188584985457cbc90c95218587cb
 assets-test: d69a1f3b497b1f43dc95086ebb57ac35a1951fa0
 sandbox-content-test: d361230fd909188584985457cbc90c95218587cb
