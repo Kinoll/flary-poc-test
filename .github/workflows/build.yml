@@ -76,16 +76,24 @@ jobs:
           persist-credentials: false
 
       # A source branch from before the shared build action cannot be built
-      # here: say so in one line instead of failing on a missing action.
-      # The ref comes from source-ref (the CMS can write it): only branch-name
-      # characters are printed, so it cannot inject a workflow command.
+      # here: say so in one line instead of failing on a missing action. A CMS
+      # draft (cms/*) gets its own message: drafts are checked in the preview
+      # of the upcoming issue, and CMS branches must not be rebased. The ref
+      # comes from source-ref (the CMS can write it): only branch-name
+      # characters are kept, before the cms/ test and before printing, so it
+      # cannot inject a workflow command.
       - name: The source has the shared build action
         env:
           SOURCE_SHA: ${{ needs.seed.outputs.source-sha }}
         run: |
           if [ ! -f src/.github/actions/site-build/action.yml ]; then
             ref=$(head -n 1 source-ref | tr -cd 'A-Za-z0-9._/-')
-            echo "::error title=No shared build action::${ref}@${SOURCE_SHA:0:12} has no .github/actions/site-build - rebase the branch on master of ${SOURCE_REPOSITORY}"
+            case "$ref" in
+              cms/*)
+                echo "::error title=CMS draft without the shared build action::${ref}@${SOURCE_SHA:0:12} is a CMS draft opened before the shared build action. Drafts are checked in the preview of the upcoming issue, not here. Set source-ref back to master or to a code branch, and do not rebase CMS branches." ;;
+              *)
+                echo "::error title=No shared build action::${ref}@${SOURCE_SHA:0:12} has no .github/actions/site-build - rebase the branch on master of ${SOURCE_REPOSITORY}" ;;
+            esac
             exit 1
           fi
 

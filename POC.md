@@ -150,7 +150,9 @@ shared action) stops at the step "The source has the shared build action"
 with one error, `No shared build action: <ref>@<sha12> has no
 .github/actions/site-build - rebase the branch on master of
 Kinoll/flary-poc-prod`; to check on GitHub with `source-ref` naming such a
-branch (the published site stays).
+branch (the published site stays). A CMS draft (`cms/*`) gets its own
+error, "CMS draft without the shared build action": drafts are checked in
+the preview of the upcoming issue, and CMS branches are not rebased.
 
 ## Step 2 for Dominik: a CMS draft across a refresh
 

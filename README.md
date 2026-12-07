@@ -27,7 +27,9 @@ co kiedy było testowane. Powrót: wpisz z powrotem `master`.
 Zmiana nazwy gałęzi zawsze kopiuje treści testowe z nowej gałęzi, więc
 treści pasują do testowanego kodu. Gałąź sprzed wspólnej akcji budowania
 (bez `.github/actions/site-build`) kończy się jednym błędem „No shared build
-action” - trzeba ją przenieść (rebase) na aktualny `master` źródła.
+action” - trzeba ją przenieść (rebase) na aktualny `master` źródła. Szkic
+CMS-a (`cms/*`) dostaje osobny komunikat: szkice sprawdza się w podglądzie
+nadchodzącego wydania, a gałęzi CMS-a się nie przenosi.
 
 ## Kiedy treści testowe się odświeżają
 
