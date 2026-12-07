@@ -37,6 +37,11 @@ treści pasują do testowanego kodu.
 - ręcznie: Actions → „Seed and build the test site” → Run workflow →
   zaznacz „refresh”. To odrzuca zmiany w piaskownicy.
 
+Szkic z CMS otwarty przed odświeżeniem po publikacji przywraca swoją wersję
+całego pliku, także to, co odświeżenie w nim zmieniło. Jeśli szkic i
+odświeżenie zmieniły te same linie, CMS nie ostrzega: zapisuje plik ze szkicu
+(commit „Force merge of: …”).
+
 ## Jak odzyskać odrzucone zmiany
 
 Odświeżenie to zwykły commit „Seed from <gałąź>@<sha>”; poprzednie treści
