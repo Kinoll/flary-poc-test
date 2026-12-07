@@ -25,7 +25,9 @@ Zmień jedną linię w `source-ref` na nazwę gałęzi źródła i zrób commit 
 co kiedy było testowane. Powrót: wpisz z powrotem `master`.
 
 Zmiana nazwy gałęzi zawsze kopiuje treści testowe z nowej gałęzi, więc
-treści pasują do testowanego kodu.
+treści pasują do testowanego kodu. Gałąź sprzed wspólnej akcji budowania
+(bez `.github/actions/site-build`) kończy się jednym błędem „No shared build
+action” - trzeba ją przenieść (rebase) na aktualny `master` źródła.
 
 ## Kiedy treści testowe się odświeżają
 
