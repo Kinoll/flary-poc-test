@@ -26,4 +26,4 @@ Niniejszy artykuł testuje wyświetlanie tekstu bez obrazka w karcie artykułu i
 
 Redakcja *Flar* dziękuje klasie robotniczej za inspirację, przeprasza za formularz kontaktowy i obiecuje, że odpowiedź przyjdzie w ciągu tygodnia.
 
-Akapit dopisany w źródle na próbę odświeżenia piaskownicy.
+Ale jaja.
